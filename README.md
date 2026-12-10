@@ -76,6 +76,7 @@ Crea un `docker-compose.yml`:
 services:
   rest4sftp:
     build: .
+    restart: unless-stopped
     ports:
       - "127.0.0.1:9990:8080"
     command: --ftps
