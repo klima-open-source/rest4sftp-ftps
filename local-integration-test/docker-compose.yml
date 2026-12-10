@@ -3,6 +3,7 @@ version: "3"
 services:
   ftpserver:
     image: "stilliard/pure-ftpd"
+    restart: unless-stopped
     environment:
       - FTP_USER_NAME=bob
       - FTP_USER_PASS=12345
@@ -15,6 +16,7 @@ services:
 
   sftp:
     image: "atmoz/sftp"
+    restart: unless-stopped
     ports:
     - "2222:22"
     volumes:
