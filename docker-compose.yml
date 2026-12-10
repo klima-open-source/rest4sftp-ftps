@@ -1,0 +1,7 @@
+services:
+  rest4sftp:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "0.0.0.0:9990:8080"
+    command: --ftps
